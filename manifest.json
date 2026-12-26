@@ -1,0 +1,16 @@
+{
+  "name": "PM SHRI Government Adarsha Vidyalaya",
+  "short_name": "PM SHRI GAV",
+  "description": "Official campus portal, virtual labs, clubs, notices, and events for PM SHRI Government Adarsha Vidyalaya, Mallayyanapura.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#102a56",
+  "theme_color": "#102a56",
+  "icons": [
+    {
+      "src": "/images/school-emblem.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

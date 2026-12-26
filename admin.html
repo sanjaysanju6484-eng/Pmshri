@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Panel | PM SHRI Government Adarsha Vidyalaya</title>
+  <link rel="stylesheet" href="/css/admin.css?v=25" />
+  <link rel="icon" id="dynamic-favicon" href="/images/school-emblem.svg" />
+  <link rel="apple-touch-icon" id="dynamic-apple-icon" href="/images/school-emblem.svg" />
+</head>
+<body>
+  <!-- LOGIN SCREEN -->
+  <div id="login-view" class="login-wrap">
+    <div class="login-card">
+      <div class="login-brand">
+        <img src="/images/school-emblem.svg" alt="PM SHRI Emblem" />
+        <h1>School Admin Portal</h1>
+        <p>PM SHRI Government Adarsha Vidyalaya CMS</p>
+      </div>
+      <div id="login-error" class="login-error"></div>
+      <form id="login-form">
+        <div class="form-group">
+          <label for="login-user">Username</label>
+          <input class="input" id="login-user" name="username" required autocomplete="username" placeholder="admin" />
+        </div>
+        <div class="form-group">
+          <label for="login-pass">Password</label>
+          <input class="input" id="login-pass" name="password" type="password" required autocomplete="current-password" placeholder="Enter admin password" />
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;padding:12px;">Sign In to Dashboard</button>
+      </form>
+      <div style="text-align:center;margin-top:18px;font-size:.84rem;">
+        <a href="/index.html" style="color:#0b223d;font-weight:700;">&larr; Back to School Website</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile sidebar backdrop MUST stay outside .admin-shell grid -->
+  <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+  <!-- SAAS ADMIN DASHBOARD -->
+  <div id="admin-app" class="admin-shell hidden">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-brand">
+        <img src="/images/school-emblem.svg" alt="Logo" />
+        <div>
+          <strong>PM SHRI GAV <span style="background:linear-gradient(135deg,#fbbf24,#f59e0b);color:#0b223d;font-size:10px;padding:2px 7px;border-radius:999px;margin-left:4px;vertical-align:middle;font-weight:800;box-shadow:0 2px 6px rgba(245,158,11,.45);">v25</span></strong>
+          <small>Content Admin Studio</small>
+        </div>
+      </div>
+      <nav class="side-nav">
+        <div class="side-group-label">Overview</div>
+        <button type="button" class="side-btn active" data-tab="dashboard"><span class="adm-ico-3d" style="background:linear-gradient(145deg,#38bdf8,#1d4ed8);"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg></span> <span>Dashboard</span></button>
+        <button type="button" class="side-btn" data-tab="server_monitor"><span class="adm-ico-3d" style="background:linear-gradient(145deg,#10b981,#047857);"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="7" rx="2"/><rect x="2" y="14" width="20" height="7" rx="2"/><line x1="6" y1="6.5" x2="6.01" y2="6.5"/><line x1="6" y1="17.5" x2="6.01" y2="17.5"/><polyline points="12 6.5 14 6.5 15 4.8 16.5 8.2 17.5 6.5 19 6.5"/></svg></span> <span>Server Status &amp; Monitor</span></button>
+        <button type="button" class="side-btn" data-tab="page_studio"><span class="adm-ico-3d" style="background:linear-gradient(145deg,#38bdf8,#9b1c2c);"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></span> <span>Visual Page Studio</span></button>
+        <button type="button" class="side-btn" data-tab="homepage"><span class="adm-ico-3d" style="background:linear-gradient(145deg,#f472b6,#9333ea);"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r=".5"/><circle cx="17.5" cy="10.5" r=".5"/><circle cx="8.5" cy="7.5" r=".5"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg></span> <span>Homepage &amp; Font Sizes</span></button>
+        <button type="button" class="side-btn" data-tab="labs"><span class="adm-ico-3d" style="background:linear-gradient(145deg,#2dd4bf,#0f766e);"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v7.31"/><path d="M14 9.3V1.99"/><path d="M8.5 2h7"/><path d="M14 9.3a6.5 6.5 0 1 1-4 0"/><path d="M5.52 16h12.96"/></svg></span> <span>Labs, Clubs &amp; Sims</span></button>
+        <div class="side-group-label">Content Studio</div>
+        <button type="button" class="side-btn" data-tab="notices"><span class="adm-ico-3d" style="background:linear-gradient(145deg,#fbbf24,#d97706);"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg></span> <span>Scrolling Notices</span></button>
+        <button type="button" class="side-btn" data-tab="pages"><span class="adm-ico-3d" style="background:linear-gradient(145deg,#60a5fa,#2563eb);"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></span> <span>Custom Pages</span></button>
+        <button type="button" class="side-btn" data-tab="results"><span class="adm-ico-3d" style="background:linear-gradient(145deg,#34d399,#059669);"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></span> <span>SSLC Results &amp; Strength</span></button>
+        <button type="button" class="side-btn" data-tab="facilities"><span class="adm-ico-3d" style="background:linear-gradient(145deg,#fb923c,#c2410c);"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span> <span>Student Facilities</span></button>
+        <button type="button" class="side-btn" data-tab="clubs"><span class="adm-ico-3d" style="background:linear-gradient(145deg,#a78bfa,#6d28d9);"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span> <span>School Clubs</span></button>
+        <button type="button" class="side-btn" data-tab="achievements"><span class="adm-ico-3d" style="background:linear-gradient(145deg,#facc15,#b45309);"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg></span> <span>Achievements</span></button>
+        <button type="button" class="side-btn" data-tab="gallery"><span class="adm-ico-3d" style="background:linear-gradient(145deg,#34d399,#047857);"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg></span> <span>Photo Gallery</span></button>
+        <button type="button" class="side-btn" data-tab="media_library"><span class="adm-ico-3d" style="background:linear-gradient(145deg,#f43f5e,#be123c);"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><line x1="10" y1="11" x2="10" y2="17"/><line x1="14" y1="11" x2="14" y2="17"/></svg></span> <span>Manage / Remove Images</span></button>
+        <button type="button" class="side-btn" data-tab="downloads"><span class="adm-ico-3d" style="background:linear-gradient(145deg,#fb923c,#ea580c);"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></span> <span>Downloads &amp; Forms</span></button>
+        <div class="side-group-label">Institution</div>
+        <button type="button" class="side-btn" data-tab="faculty"><span class="adm-ico-3d" style="background:linear-gradient(145deg,#38bdf8,#0284c7);"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span> <span>Faculty &amp; Staff</span></button>
+        <button type="button" class="side-btn" data-tab="faqs"><span class="adm-ico-3d" style="background:linear-gradient(145deg,#c084fc,#7e22ce);"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></span> <span>School FAQs</span></button>
+        <button type="button" class="side-btn" data-tab="highlights"><span class="adm-ico-3d" style="background:linear-gradient(145deg,#facc15,#ca8a04);"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span> <span>Highlights &amp; Labs</span></button>
+        <button type="button" class="side-btn" data-tab="inquiries"><span class="adm-ico-3d" style="background:linear-gradient(145deg,#fb7185,#be123c);"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span> <span>Inquiries Inbox</span></button>
+        <div class="side-group-label">System</div>
+        <button type="button" class="side-btn" data-tab="settings"><span class="adm-ico-3d" style="background:linear-gradient(145deg,#94a3b8,#475569);"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.604.852.997 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></span> <span>School Info &amp; Ticker</span></button>
+        <button type="button" class="side-btn" data-tab="security"><span class="adm-ico-3d" style="background:linear-gradient(145deg,#4ade80,#15803d);"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span> <span>Account &amp; Password</span></button>
+      </nav>
+      <div class="sidebar-footer">
+        <a href="/index.html" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:8px;"><span class="adm-ico-3d" style="background:linear-gradient(145deg,#38bdf8,#1d4ed8);"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span> <span>Open Live Website &rarr;</span></a>
+        <button type="button" class="btn btn-danger btn-sm" id="logout-btn" style="width:100%;justify-content:center;">Logout</button>
+      </div>
+    </aside>
+
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" class="btn btn-light btn-sm mobile-menu-btn" id="mobile-menu-btn">Menu</button>
+          <h2 id="page-title">Dashboard Overview</h2>
+        </div>
+        <div class="topbar-right">
+          <span class="status-chip">Local Server Ready</span>
+          <span class="topbar-user" id="admin-user-label">Admin</span>
+        </div>
+      </header>
+      <main class="content" id="tab-content"></main>
+    </div>
+  </div>
+
+  <script src="/js/admin.js?v=25"></script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Labs, Clubs &amp; Interactive Simulations | PM SHRI Government Adarsha Vidyalaya</title>
+  <link rel="stylesheet" href="/css/style.css?v=25" />
+  <link rel="stylesheet" href="/css/labs.css?v=25" />
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="icon" id="dynamic-favicon" href="/images/school-emblem.svg" />
+  <link rel="apple-touch-icon" id="dynamic-apple-icon" href="/images/school-emblem.svg" />
+</head>
+<body data-page="labs">
+  <div id="site-header"></div>
+
+  <section class="page-banner labs-hero">
+    <div class="container">
+      <div class="eyebrow">Hands-On Learning &amp; Virtual Labs</div>
+      <h1>Department Labs, Clubs &amp; Interactive Simulations</h1>
+      <p>Explore Physics, Chemistry, Biology, ATL Electronics, Computer Lab, AI Lab, Maths Lab, and SVYM Digital Classroom — right from any phone, tablet, or computer.</p>
+    </div>
+  </section>
+
+  <main class="labs-main">
+    <div class="container">
+      <div class="labs-filter-bar" id="labs-filter-bar"></div>
+      <div class="labs-dept-grid" id="labs-dept-grid">
+        <div class="loading-box">Loading labs &amp; simulations...</div>
+      </div>
+
+      <section class="labs-workspace hidden" id="labs-workspace">
+        <div class="ws-head">
+          <div>
+            <span class="ws-badge" id="ws-cat">Department</span>
+            <h2 id="ws-title">Department Name</h2>
+            <p id="ws-tagline" class="ws-tagline"></p>
+          </div>
+          <button type="button" class="btn btn-light btn-sm" id="ws-close-btn">&larr; Back to All Labs</button>
+        </div>
+
+        <div class="ws-meta-grid">
+          <div class="ws-info-card">
+            <h3>About This Lab / Club</h3>
+            <p id="ws-overview"></p>
+          </div>
+          <div class="ws-info-card">
+            <h3>Key Activities &amp; Details</h3>
+            <p id="ws-activities"></p>
+            <div class="ws-meta-chips">
+              <span id="ws-teacher"></span>
+              <span id="ws-room"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="ws-sim-section">
+          <div class="ws-sim-head">
+            <h3>Interactive Simulations &amp; Experiments</h3>
+            <div class="ws-sim-tabs" id="ws-sim-tabs"></div>
+          </div>
+          <div class="ws-sim-stage" id="ws-sim-stage"></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="/js/i18n.js?v=25"></script>
+  <script src="/js/app.js?v=25"></script>
+  <script src="/js/labs.js?v=25"></script>
+</body>
+</html>
