@@ -1,0 +1,14 @@
+# Python & SQLite
+__pycache__/
+*.py[cod]
+backend/data/*.db
+backend/data/*.db-wal
+backend/data/*.db-shm
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.env
